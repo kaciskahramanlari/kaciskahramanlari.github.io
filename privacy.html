@@ -44,24 +44,30 @@ footer p{margin:0 0 6px}
 <ul>
 <li>No account. We never ask for your name, email or phone number.</li>
 <li>No servers. Your game progress stays on your device and we cannot access it.</li>
-<li>No analytics tools in the game.</li>
+<li>We have not added analytics tools. The purchase library in the game, Unity In-App Purchasing, sends purchase reports to Unity Technologies (see section 6).</li>
 <li>The game shows ads. Ads are served by Google AdMob, which processes some device data to do so.</li>
-<li>Purchases are handled by Apple or Google. We never see your card details.</li>
+<li>Payments are handled by Apple or Google. We never see your card details.</li>
 <li>If Kids mode is on, or the age question treats the player as a child (turning 13 this year, or younger), ads are requested with child-safe settings.</li>
+<li>Players who turn 16 this year, or are younger, are treated as under the age of consent: personalized ads are not requested and Google's consent form is not shown to them.</li>
 </ul>
 </section>
 
 <h2>1. Who we are</h2>
-<p>Escape Heroes (Turkish name: <span lang="tr">Kaçış Kahramanları</span>) is developed by Tuğberk Müezzinoğlu, an individual developer based in Türkiye. "We" in this policy means this developer. Under the Turkish Personal Data Protection Law No. 6698 (KVKK) and the EU General Data Protection Regulation (GDPR), we are the data controller for the decisions we make about the game.</p>
+<p>Escape Heroes, listed on the App Store as Escape Heroes: Toy Run (Turkish name: <span lang="tr">Kaçış Kahramanları</span>), is developed by Tuğberk Müezzinoğlu, an individual developer based in Türkiye. "We" in this policy means this developer. Under the Turkish Personal Data Protection Law No. 6698 (KVKK) and the EU General Data Protection Regulation (GDPR), we are the data controller for the decisions we make about the game.</p>
 <p>Contact: <a href="mailto:kaciskahramanlari@gmail.com">kaciskahramanlari@gmail.com</a></p>
 
 <h2>2. Information stored on your device</h2>
-<p>The game saves your progress in a file on your device. It contains: coins and sparks, heroes and costumes, records and missions, sound, vibration and language settings, the Kids mode setting, the result of the age question (yes or no only), purchase status and the transaction numbers provided by the store. Transaction numbers are kept so that the same purchase is never delivered twice.</p>
+<p>The game saves your progress in a file on your device. It contains your game progress, statistics and settings, for example coins and sparks, heroes, costumes and cards, player level, upgrades and boosts, records, missions and achievements, weekly race and hunt progress, an unfinished run, the daily reward streak and daily counters (with their dates), sound, vibration and language settings and the Kids mode setting. It also contains the two results of the age question (each only yes or no), purchase status and the transaction numbers provided by the store. Transaction numbers are kept so that the same purchase is never delivered twice.</p>
 <p>This file is not sent to us. We cannot access it.</p>
 <p>If your device backup is on (such as iCloud Backup or Android backup), the save file may be included in that backup. Backups are kept by Apple or Google in your account.</p>
 
 <h2>3. The age question</h2>
-<p>After the tutorial, the game asks once for your year of birth. We ask only to set up ads that suit your age. The year is not stored. Because we ask only for the year, we work with calendar years: we subtract the year of birth from the current year, and if the result is 13 or less the player is treated as a child. This means players who turn 13 this year are also treated as children. Only this result (treated as a child: yes or no) is kept in the save file on the device. It is not sent to Google as an age; it is used only as a "child-directed" flag on ad requests.</p>
+<p>After the tutorial, the game asks once for your year of birth. We ask only to set up ads that suit your age. The year is not stored. Because we ask only for the year, we work with calendar years: we subtract the year of birth from the current year.</p>
+<ul>
+<li>If the result is 13 or less, the player is treated as a child. This means players who turn 13 this year are also treated as children.</li>
+<li>If the result is 16 or less, the player is treated as under the age of digital consent, in every country. This group includes all children.</li>
+</ul>
+<p>Only these results (yes or no for each) are kept in the save file on the device. They are not sent to Google as an age. The game uses the two results for three things: as flags on the request to Google's consent service and on ad requests, to turn off interstitial ads for children, and to hide the ad-removal offers (Remove Ads and the Escape Pack pop-up) from children (see section 5).</p>
 
 <h2>4. Kids mode</h2>
 <p>Kids mode in Settings slows the game down, gives a second chance and turns off interstitial ads. While Kids mode is on, every ad request is flagged as child-directed. Turning Kids mode on is free; turning it off shows the parental check.</p>
@@ -72,12 +78,12 @@ footer p{margin:0 0 6px}
 <li>Rewarded ads are always optional. They never open unless you tap the button.</li>
 <li>Interstitial ads appear only after a run ends, when you leave the end-of-run screen, and not often. They never appear in Kids mode or for players the age question treats as children.</li>
 </ul>
-<p>To show ads, measure them and prevent abuse, Google may process:</p>
+<p>To show and measure ads, prevent abuse, and measure and improve its own services, Google may process:</p>
 <ul>
 <li>Device identifiers (for example the Android advertising ID or app-specific identifiers).</li>
-<li>IP address and the approximate location derived from it.</li>
-<li>Ad interactions (which ads were shown, taps, views).</li>
-<li>Technical information (device model, operating system version, language) and crash and performance data of the ad component.</li>
+<li>IP address and approximate location. Google may estimate approximate location from the IP address; the game itself never asks for location permission.</li>
+<li>App and ad interactions (app launches, which ads were shown, taps, views).</li>
+<li>Technical information (device model, operating system version, language) and crash and performance data of the app and the ad component.</li>
 </ul>
 <p>Google processes this information under its own policies:</p>
 <ul>
@@ -89,21 +95,32 @@ footer p{margin:0 0 6px}
 <li>All ads are requested with the lowest content rating suitable for general audiences (G).</li>
 <li>On iPhone we do not ask for tracking permission (App Tracking Transparency). The iPhone advertising identifier (IDFA) is not used and we do not track you across apps.</li>
 <li>If Kids mode is on, or the age question treats the player as a child (see section 3), ad requests are flagged as "child-directed" and "under the age of consent". According to Google, personalized ads and remarketing are turned off for these requests.</li>
-<li>In regions such as the European Economic Area and the United Kingdom, Google's consent form is shown. It is up to you whether ads may be personalized. You can play even if you do not consent; ads are then shown without personalization or in a limited form.</li>
-<li>You can change your consent choice at any time: tap the "Privacy options" button in the game's Settings and Google's consent form opens again. The button appears only in regions where the consent form is shown.</li>
+<li>If the age question gives 16 or less but the player is not treated as a child (see section 3), the game's request to Google's consent service is flagged as "under the age of consent" and ad requests receive Google's teen treatment. According to Google, personalized ads and remarketing are turned off for these requests too. Google's consent form is not shown to these players; where consent is required, ads are then shown only in a limited form or not at all.</li>
+<li>In regions such as the European Economic Area and the United Kingdom, Google's consent form is shown to other players. The form lists the ad technology providers Google commonly uses (<a href="https://support.google.com/admob/answer/9012903?hl=en">Google's provider list</a>). It is up to you whether ads may be personalized. You can play even if you do not consent; ads are then shown without personalization or in a limited form.</li>
+<li>You can change your consent choice at any time: tap the "PRIVACY AND COOKIE SETTINGS" button in the game's Settings. A parental check appears first, then Google's consent form opens again. Some purposes rely on legitimate interest; players or parents can object to them in the consent form, which they reopen with this button. The button appears only where Google requires these settings for the player, for example in the European Economic Area and the United Kingdom.</li>
 <li>On Android you can reset or delete your advertising ID in the ads section of your device settings.</li>
 <li>If you buy Remove Ads, interstitial ads stop. Rewarded ads stay available as an option, so the ad component keeps running.</li>
+<li>If you see an ad that is not suitable, report it from Settings &gt; REPORT AN AD (after the parental check) or by email; see the <a href="index.html#ad-report">support page</a>. We block reported ads in AdMob.</li>
 </ul>
 
 <h2>6. Purchases</h2>
-<p>In-app purchases are processed by the Apple App Store or Google Play. We do not see or store your payment or card details. To deliver a purchase, the game receives a confirmation and a transaction number from the store. These are kept only in the save file on your device (see section 2). Apple and Google keep your purchase history under their own policies.</p>
+<p>In-app purchases are paid through the Apple App Store or Google Play. We do not see or store your payment or card details. To deliver a purchase, the game receives a confirmation and a transaction number from the store and keeps them in the save file on your device (see section 2). Apple and Google keep your purchase history under their own policies.</p>
+<h3>Unity In-App Purchasing</h3>
+<p>The game talks to the store through Unity In-App Purchasing, a purchase library made by Unity Technologies. When a purchase is started, paid, fails or is delivered, and when an unfinished purchase is completed as the game starts, the library sends a purchase report to Unity. The report contains:</p>
+<ul>
+<li>purchase and transaction information: product, price and currency, transaction number and the store's confirmation of the purchase;</li>
+<li>device and app identifiers: on iPhone the identifier for vendor (IDFV), plus an installation identifier and a session identifier that the library creates;</li>
+<li>device and technical information, such as device model, operating system version, language and region settings and the game's version;</li>
+<li>the approximate location (country), which Unity's servers may derive from the IP address.</li>
+</ul>
+<p>According to Unity, it uses this information to run the purchase service, for example so that the same purchase is not processed twice, and to provide revenue reports. Unity may also use transaction information for its own financial reporting, legal compliance, security and fraud prevention. These reports are sent whether or not you agreed to personalized ads, and also for players treated as children and in Kids mode, because the purchase service needs them. The iPhone advertising identifier (IDFA) is not read. Unity keeps its service logs for 30 days and keeps transaction numbers so that a purchase is not processed twice. Unity processes this information under its own policy: <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity Game Player and App User Privacy Policy</a>.</p>
 <p>Before every real-money purchase, a parental check appears: a two-digit addition. The answer is typed on a number keypad; after two wrong answers in a row the check is locked for 60 seconds.</p>
 
 <h2>7. Accounts, analytics and permissions</h2>
 <ul>
 <li>There are no accounts, sign-in, chat or sharing features.</li>
-<li>We have not added any analytics or crash reporting tools.</li>
-<li>The game is built with the Unity engine by Unity Technologies. Under Unity's own policy, the engine may send technical information such as device model and operating system version to Unity: <a href="https://unity.com/legal/privacy-policy">Unity Privacy Policy</a>.</li>
+<li>We have not added any analytics or crash reporting tools, and we do not use Unity's analytics or account services. The ad component (section 5) and the purchase library (section 6) send the data described there for their own operation.</li>
+<li>The game is built with the Unity engine by Unity Technologies. Under Unity's own policy, the engine may send technical information such as device model and operating system version to Unity: <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity Game Player and App User Privacy Policy</a>.</li>
 <li>Apple and Google give us aggregated statistics, such as download counts and crash summaries, under their own policies. These statistics do not show who you are.</li>
 <li>The game does not ask for camera, microphone, location, contacts or photos permissions.</li>
 </ul>
@@ -112,32 +129,42 @@ footer p{margin:0 0 6px}
 <p>The game is suitable for all ages and may appeal to children. We do not ask for or collect information such as name, email, phone or address from any player, including children.</p>
 <ul>
 <li>If the age question treats the player as a child (see section 3), or Kids mode is on, ad requests are flagged as "child-directed" (for the US COPPA rules) and "under the age of consent" (for the EU GDPR rules). Personalized ads are then not requested and interstitial ads are not shown.</li>
-<li>In the EU, the age of digital consent varies by country between 13 and 16. Our age question treats players who turn 13 this year, and anyone younger, as children (see section 3). If you are under the age of consent in your country, fill in the consent form with a parent or turn on Kids mode.</li>
-<li>A parental check appears before every real-money purchase, before Kids mode is turned off and before a link in Settings leaves the game.</li>
+<li>In the EU, the age of digital consent varies by country between 13 and 16. So that no player below that age decides on consent alone, the game treats everyone who turns 16 this year, or is younger, as under the age of consent in every country (see section 3). Google's consent form is not shown to these players and personalized ads are not requested.</li>
+<li>A parental check appears before every real-money purchase, before Kids mode is turned off, before progress is reset, and before a button in Settings leaves the game, opens an email or opens Google's privacy and cookie settings.</li>
 <li>If you believe your child has sent us information by email, contact us and we will delete it.</li>
 </ul>
+<h3>Notice for parents in the United States (COPPA)</h3>
+<p>Players the game treats as children (see section 3) and players in Kids mode never give us a name, email address or account. The following data can still leave their device:</p>
+<ul>
+<li>Google LLC (AdMob) receives, with each child-directed ad request, device and app identifiers (not the IDFA), the IP address and the approximate location derived from it, app and ad interactions and technical information. For these requests Google turns off personalized ads and remarketing and applies its child ad-serving protections.</li>
+<li>Unity Technologies (Unity In-App Purchasing) receives the purchase reports described in section 6 if a purchase is started on that device. A parental check appears before every purchase.</li>
+<li>We, the developer, receive none of this data. We only see totals in the Apple, Google and AdMob reports.</li>
+</ul>
+<p>This data is used to show and measure ads that are not personalized, to limit how often ads appear, to prevent fraud and to process purchases. We keep no personal information about children outside the device. Google and Unity keep their data under their own rules (sections 5, 6 and 9). The operators are: Tuğberk Müezzinoğlu (the developer, see section 15), Google LLC and Unity Technologies. A parent can ask us to review or delete information about their child, or to stop further collection, by writing to <a href="mailto:kaciskahramanlari@gmail.com">kaciskahramanlari@gmail.com</a>. We pass requests about purchase reports to Unity. Deleting the game stops all further collection from that device.</p>
 
 <h2>9. Retention and deletion</h2>
 <ul>
 <li>The save file stays on your device until you delete the game or reset your progress.</li>
-<li>Settings &gt; Reset progress deletes coins, heroes and records. Purchases are kept.</li>
+<li>Settings &gt; Reset progress first shows the parental check, then asks you to confirm the reset. Erased: coins, player level, heroes won by playing or bought with coins, hero cards and levels, upgrades, boosts (including boosts bought with sparks), costumes won in the weekly hunt, missions, the race league, records and the rest of the game progress. Kept: your spark balance; the costumes you bought with sparks; your real-money purchases (Remove Ads, the Escape Pack, the Broken-Wing Dragon; restorable); your achievements and the rewards you collected for them; the age question results and Kids mode; your daily reward streak; today's limits (daily spark, gate chest and rewarded-ad counters). Your sound, vibration and language settings are kept too. Spark rewards cannot be earned a second time because of a reset.</li>
 <li>Deleting the game (or clearing its data on Android) removes all game data and your ad consent choice from the device. Your device backups may still hold a copy.</li>
 <li>We have no servers, so we hold no player data to delete. If you email us, we delete the conversation when you ask.</li>
 <li>Google decides how long it keeps the data it processes for ads.</li>
+<li>Unity keeps the purchase reports described in section 6 under its own rules: service logs for 30 days, and transaction numbers so that a purchase is not processed twice.</li>
 <li>Apple and Google keep purchase records under their own rules.</li>
 </ul>
 
 <h2>10. Your rights (KVKK and GDPR)</h2>
 <p>Under Article 11 of the KVKK you have the right to: learn whether your personal data is processed; request information if it is; learn the purpose of processing and whether the data is used for that purpose; know the third parties it is transferred to; ask for it to be corrected if incomplete or wrong, or deleted or destroyed; ask for these actions to be reported to the third parties it was transferred to; object to a result against you that arises only from automated analysis; and claim compensation for damage caused by unlawful processing.</p>
 <p>Under the GDPR you have the rights of access, rectification, erasure, restriction of processing, data portability, objection, and withdrawal of consent.</p>
-<p>Because we hold no data that identifies you, you can satisfy most of these requests yourself by deleting the game. For ad data you can use Google's privacy tools. If you write to us at <a href="mailto:kaciskahramanlari@gmail.com">kaciskahramanlari@gmail.com</a>, we will reply within 30 days at the latest.</p>
+<p>Because we hold no data that identifies you, you can satisfy most of these requests yourself by deleting the game. For ad data you can use Google's privacy tools. For the purchase reports held by Unity, write to us: we check the request and pass it to Unity, which acts on our instructions. For data that Unity uses for its own purposes, you can also contact Unity directly as described in its policy (section 6). If you write to us at <a href="mailto:kaciskahramanlari@gmail.com">kaciskahramanlari@gmail.com</a>, we will reply within 30 days at the latest.</p>
 <p>In Türkiye you must first apply to us. If you are not satisfied with our reply, you may complain to the Personal Data Protection Board (<span lang="tr">Kişisel Verileri Koruma Kurulu</span>). In the EU you may lodge a complaint with the data protection authority of your country.</p>
 
-<h2>11. International transfers</h2>
-<p>Ad data processed by Google may be processed on servers outside Türkiye. Store transactions may also be processed on Apple's and Google's infrastructure abroad. The safeguards these companies use for transfers are described in their own policies.</p>
+<h2>11. Third parties and international transfers</h2>
+<p>The game shares user data only with these companies, and only so that it can show ads, sell items and be distributed: Google LLC (AdMob ads and the consent form), Unity Technologies (Unity In-App Purchasing), and Apple or Google as the app store. Each of them provides the same or equal protection of user data as stated in this policy and is bound by its own privacy and data protection terms. Google and Unity also use some of this data for their own purposes, as their policies linked in sections 5 and 6 describe.</p>
+<p>Ad data processed by Google and purchase reports processed by Unity may be processed on servers outside Türkiye, for example in the United States. Store transactions may also be processed on Apple's and Google's infrastructure abroad. The safeguards these companies use for transfers are described in their own policies.</p>
 
 <h2>12. Security</h2>
-<p>Ad and store connections use encryption (HTTPS). The save file stays in the game's own storage area on your device.</p>
+<p>Ad, purchase and store connections use encryption (HTTPS). The save file stays in the game's own storage area on your device.</p>
 
 <h2>13. This website</h2>
 <p>These pages are published with GitHub Pages. We do not use cookies, analytics or external font services. GitHub may process your IP address for security and technical logs when serving the site: <a href="https://github.com/site/privacy">GitHub privacy statement</a>.</p>
